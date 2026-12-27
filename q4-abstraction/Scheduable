@@ -1,0 +1,6 @@
+// NAME: GBENYO KENNEDY
+// STUDENT ID: 22481796
+// Question 4
+public interface Schedulable {
+    String schedule(String dateTime);
+}
