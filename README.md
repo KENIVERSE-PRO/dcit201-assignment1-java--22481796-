@@ -5,7 +5,8 @@ https://github.com/KENIVERSE-PRO/dcit201-assignment1-java--22481796-.git
 
 ### **Name:** GBENYO KENNEDY
 ### **Student ID:** 22481796  
-**Public GitHub repository:** [Paste your repository URL here]
+**Public GitHub repository:** 
+https://github.com/KENIVERSE-PRO/dcit201-assignment1-java--22481796-.git
 
 This repository contains my solutions to the four questions in the DCIT 201 Programming I assignment. I have kept the programs in separate folders so that each question can be compiled and tested independently.
 
