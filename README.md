@@ -1,7 +1,7 @@
 22481796 
 Gbenyo Kennedy
 https://github.com/KENIVERSE-PRO/dcit201-assignment1-java--22481796-.git
-# DCIT 201 â€“ Assignment 1: Object-Oriented Programming Principles in Java
+# DCIT 201  Assignment 1: Object-Oriented Programming Principles in Java
 
 ### **Name:** GBENYO KENNEDY
 ### **Student ID:** 22481796  
@@ -13,7 +13,7 @@ This repository contains my solutions to the four questions in the DCIT 201 Prog
 
 Open a terminal in the folder for the question you want to test. Compile the Java files and run the test class as shown below. Java 16 or later is required because Question 3 and Question 4 use pattern matching with `instanceof`.
 
-### Question 1 â€“ Encapsulation
+### Question 1  Encapsulation
 
 
 **What the program demonstrates:** It creates two mobile money wallets and tests deposits, withdrawals, transfers, PIN changes and invalid phone numbers. It also prints the wallet balances at the end.
@@ -42,7 +42,7 @@ Kojo transactions: 1
 
 **What could go wrong if `balance` were public?** Other code could change the balance directly, including setting it to a negative amount or adding money without a deposit. This would bypass the checks in the wallet methods and make the balance unreliable.
 
-### Question 2 â€“ Inheritance
+### Question 2 Inheritance
 
 
 
@@ -90,7 +90,7 @@ overridden method is final
 
 The `final` keyword protects the method from being changed in subclasses.
 
-### Question 3 â€“ Polymorphism
+### Question 3 - Polymorphism
 
 
 **What the program demonstrates:** It places salaried staff, hourly staff, commission staff and an intern in one `Employee[]` array. The program calculates each person's pay and then adds all payments together.
@@ -117,7 +117,7 @@ Total payroll: GHS 13950.00
 
 **Why the correct role appears in an `Employee[]` array:** The array stores references using the parent type, `Employee`, but each reference points to an actual subclass object. When `toString()` calls `getRole()` and `calculatePay()`, Java uses the overridden methods belonging to that actual object. This is why an hourly employee is displayed as Hourly and an intern as Intern.
 
-### Question 4 â€“ Abstraction
+### Question 4  Abstraction
 
 
 
