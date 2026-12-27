@@ -160,13 +160,4 @@ Notification is abstract; cannot be instantiated
 
 I used ChatGPT as a learning and coding-support tool to help me understand the assignment requirements, organise the solution and review the Java implementation. I reviewed the code and should be able to explain how each class, method and test works.
 
-## Git commit plan
 
-The assignment requires at least five commits. A sensible commit history is:
-
-1. `Initial project structure and gitignore`
-2. `Q1: implement mobile money wallet and tests`
-3. `Q2: implement vehicle inheritance and tests`
-4. `Q3: implement employee polymorphism and payroll`
-5. `Q4: implement notification abstraction and tests`
-6. `Add README explanations and sample outputs`
