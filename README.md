@@ -33,7 +33,7 @@ Change PIN: true
 Invalid phone caught: Phone number must be 10 digits and start with 0.
 
 Final wallets:
-Ama Mensah (024****567): GHS 6800.00
+Ama Mensah (053****560): GHS 6800.00
 Kojo Asare (020****321): GHS 700.00
 Ama transactions: 4
 Kojo transactions: 1
